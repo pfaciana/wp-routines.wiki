@@ -17,8 +17,8 @@ class Routines {
   /* No Public Properties */
 
   /* Public Methods */
-  public addPage ( string|array|callable $config ) : Page|FALSE { }
-  public addTask ( string|array|callable $config = [], callable|null $callback = NULL ) : Task { }
+  public addPage ( string|array|Page $config ) : Page|FALSE { }
+  public addTask ( string|array|callable|Task $task ) : Task { }
   public addTasks ( Tasks $tasks ) : Tasks { }
   public get_instance (  ) : Routines { }
 

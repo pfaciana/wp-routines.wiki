@@ -19,7 +19,7 @@ class Page {
 
   /* Public Methods */
   public __construct ( array|Page $config = [] ) { }
-  public addTask ( Task $task ) : void { }
+  public addTask ( string|array|callable|Task $task ) : Task { }
   public addTasks ( Tasks $tasks ) : void { }
   public debug_bar_panels ( array $panels ) : array { }
   public get ( string|null $key = NULL, mixed|null $default = NULL ) : mixed { }
@@ -42,7 +42,7 @@ ___
 ### Methods
 ___
 * [__construct](WP_Routines_Page~__construct) - Constructor
-* [addTask](WP_Routines_Page~addTask) - Add a task to this page
+* [addTask](WP_Routines_Page~addTask) - Add a Task to this Page
 * [addTasks](WP_Routines_Page~addTasks) - Add a task group to this page
 * [debug_bar_panels](WP_Routines_Page~debug_bar_panels) - Add the WP Routines Panel to WP Debug Bar
 * [get](WP_Routines_Page~get) - Getter

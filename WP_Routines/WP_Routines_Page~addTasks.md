@@ -13,7 +13,7 @@ public addTasks ( Tasks $tasks ) : void
 ### Parameters
 ___
 #### tasks
-> **Required.** *(Tasks)*
+> **Required.** *(Tasks)* The Tasks inherited class that to add to WP Routines
 
 ### Returns
 ___

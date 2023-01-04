@@ -7,13 +7,13 @@ Add a Page to WP Routines
 ___
 
 ```php
-public addPage ( string|array|callable $config ) : Page|FALSE
+public addPage ( string|array|Page $config ) : Page|FALSE
 ```
 
 ### Parameters
 ___
 #### config
-> **Required.** *(string|array|callable)*  **Default: ['menu_slug' => 'routines_console', 'parent_slug' => 'FALSE', 'menu_title' => 'Routines', 'page_title' => 'Routines Console', 'capability' => 'manage_options', 'icon_url' => 'dashicons-embed-generic', 'position' => 'FALSE', 'admin_menu_page' => 'TRUE', 'debug_bar_panel' => 'TRUE',]**
+> **Required.** *(string|array|Page)*  **Default: ['menu_slug' => 'routines_console', 'parent_slug' => 'FALSE', 'menu_title' => 'Routines', 'page_title' => 'Routines Console', 'capability' => 'manage_options', 'icon_url' => 'dashicons-embed-generic', 'position' => 'FALSE', 'admin_menu_page' => 'TRUE', 'debug_bar_panel' => 'TRUE',]**
 > 
 > |Name|Type|Description|
 > |---|---|---|
