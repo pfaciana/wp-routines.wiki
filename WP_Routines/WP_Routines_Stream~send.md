@@ -39,8 +39,8 @@ for ( $i = 1; $i <= 5; $i++ ) {
     usleep( 100000 );
 }
 
- // Outputs
-(pause) \ (pause) | (pause) / (pause) x5
+// Outputs
+- (pause) \ (pause) | (pause) / (pause) x5
 ```
 #### Example #2
 ```php
