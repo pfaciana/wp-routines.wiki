@@ -7,17 +7,17 @@ Add the WP Routines Panel to WP Debug Bar
 ___
 
 ```php
-public debug_bar_panels ( array $panels ) : array
+public debug_bar_panels ( Panel[] $panels ) : Panel[]
 ```
 
 ### Parameters
 ___
 #### panels
-> **Required.** *(array)* all the registered WP Debug Bar panels
+> **Required.** *(Panel[])* all the registered WP Debug Bar panels
 
 ### Returns
 ___
-*(array)* the new set of WP Debug Bar panels
+*(Panel[])* the new set of WP Debug Bar panels
 
 
 ___

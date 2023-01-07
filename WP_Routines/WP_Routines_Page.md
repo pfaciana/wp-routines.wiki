@@ -21,7 +21,7 @@ class Page {
   public __construct ( array|Page $config = [] ) { }
   public addTask ( string|array|callable|Task $task ) : Task { }
   public addTasks ( Tasks $tasks ) : void { }
-  public debug_bar_panels ( array $panels ) : array { }
+  public debug_bar_panels ( Panel[] $panels ) : Panel[] { }
   public get ( string|null $key = NULL, mixed|null $default = NULL ) : mixed { }
   public registerAjax (  ) : void { }
   public render (  ) : void { }
