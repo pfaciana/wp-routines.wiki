@@ -1,0 +1,6 @@
+# ignore environment settings
+.idea/
+
+# ignore dependency directories
+node_modules/
+vendor/
